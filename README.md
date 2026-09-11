@@ -24,8 +24,6 @@ Foc
 ***
 I started my journey in the development world at a very young age, learning everything I could on my own. That allowed me to learn a little bit of everything *(I admit I broke a few things in the process)*.
 
-🏁 Road to **Computer Engineer** *(92%)*.
-
 ***
 <p align="center">
  <a href="https://twitter.com/imzaldih">
