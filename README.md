@@ -1,38 +1,31 @@
-## Hi there 👋!
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-dark.svg" alt="zaldih, materializing ideas" width="100%">
+  </picture>
+</p>
+
 What a surprise to see us here.. :shipit:
- 
-I :heart: open source, the WEB, pizza and resolving problems.
 
-🧭 Focused on web technologies such as **Angular** or **NestJs**.
+I'm Juan, though most people know me as **zaldih**. Full Stack developer, creator of [npkill](https://npkill.js.org), co-organizer of [Angular Málaga](https://angularmalaga.com) and lover of open source, the web and pizza.
 
-Making stuff, all time :fire:
+As a kid I wanted to build a giant robot that did what I told it. Frying relays got expensive, and programming gave me the same thrill without emptying my wallet. Someday I'll build that mech.
 
-Foc
+## Maybe you know me from...
 
-- Full Stack :milky_way:
-- SysAdmin :computer:
-- Videogames DEV :space_invader:
-- Maker :wrench::nut_and_bolt:
+- [npkill](https://github.com/voidcosmos/npkill): cleans up old `node_modules` and dev leftovers. [![stars](https://img.shields.io/github/stars/voidcosmos/npkill?style=flat-square&labelColor=1d2021&color=79740e)](https://github.com/voidcosmos/npkill/stargazers)
+- [themery.nvim](https://github.com/zaldih/themery.nvim): colorscheme picker for Neovim with live preview. [![stars](https://img.shields.io/github/stars/zaldih/themery.nvim?style=flat-square&labelColor=1d2021&color=79740e)](https://github.com/zaldih/themery.nvim/stargazers)
+
+## Main stack
+
+Angular · NestJS · TypeScript · Python · PostgreSQL · Google Cloud · Docker
+
+## Beyond code
+
+Cybersecurity · Aviation · Embedded systems · Astronomy · 3D design · Radio communications
+
+---
 
 <p align="center">
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/><img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/><img src="https://img.shields.io/badge/-Nestjs-red?style=for-the-badge&logo=nestjs&color=e0234e"/><img src="https://img.shields.io/badge/-docker-red?style=for-the-badge&logo=docker&color=2496ed&logoColor=white"/><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/-And_more...-red?style=for-the-badge&color=5757B0"/>
-
+  <a href="https://zaldih.com">zaldih.com</a> · <a href="https://zaldih.com/blog/">Blog</a> · <a href="https://zaldih.com/now/">Now</a> · <a href="https://x.com/imzaldih">X</a> · <a href="https://www.linkedin.com/in/juan-torres-gomez/">LinkedIn</a>
 </p>
-
-👨🏼‍💻 Actually working as **Freelancer** and in 🌱 [Event Garden](https://eventgarden.io).
-
-***
-I started my journey in the development world at a very young age, learning everything I could on my own. That allowed me to learn a little bit of everything *(I admit I broke a few things in the process)*.
-
-***
-<p align="center">
- <a href="https://twitter.com/imzaldih">
-   <img alt="Twitter logo" width="34px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
- </a>
- 
- <a href="https://www.linkedin.com/in/juan-torres-972b33163/">
-   <img alt="Linkedin logo" width="34px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
- </a>
-</p>
-
-
